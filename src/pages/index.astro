@@ -70,17 +70,17 @@ const startpages = await getCollection("startpages");
     const filtered = cards.filter((c) => {
       const tags: string[] = c.dataset.tags?.split(" ") ?? [];
       const keywords: string[] = c.dataset.keywords?.split(" ") ?? [];
+
+      const pool = [
+        ...(c.dataset.desc?.toLowerCase().split(" ") ?? []),
+        ...tags.map((t) => t.toLowerCase()),
+        ...keywords.map((k) => k.toLowerCase()),
+      ];
+
       return (
-        // If you see this again, write comments for this algorithm - I forgot how it works
-        c.dataset.title?.includes(filterKeywordString) ||
+        c.dataset.title?.toLowerCase().includes(filterKeywordString) ||
         filterKeywordArray.every((keyword) =>
-          c.dataset.desc?.includes(keyword),
-        ) ||
-        filterKeywordArray.every((keyword) =>
-          tags.some((tag: string) => tag.includes(keyword)),
-        ) ||
-        filterKeywordArray.every((keyword) =>
-          keywords.some((tag: string) => tag.includes(keyword)),
+          pool.some((t) => t.includes(keyword)),
         )
       );
     });
