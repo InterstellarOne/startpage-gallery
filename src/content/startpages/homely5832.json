@@ -1,0 +1,24 @@
+{
+  "title": "Homely",
+  "description": "A custom New Tab page, providing a quick, customizable layout of links and menus, as well as simple bookmark and history components.",
+  "image": {
+    "src": "screenshots/homely5832.png"
+  },
+  "tags": [
+    "Links",
+    "Categories",
+    "Customizable",
+    "Bookmarks",
+    "Clock",
+    "Custom CSS",
+    "Notepad",
+    "Wallpaper"
+  ],
+  "dateAdded": 1796659169842,
+  "proprietary": true,
+  "dateUpdated": 1708647643000,
+  "gitLink": "https://github.com/Terrance/Homely",
+  "chromeLink": "https://chromewebstore.google.com/detail/homely/fplghnonomhbnlhdnmjpipoomkjdpeim",
+  "stars": 113,
+  "keywords": "history notifications countdown stopwatch timer export import shopping weather themes custom font"
+}
