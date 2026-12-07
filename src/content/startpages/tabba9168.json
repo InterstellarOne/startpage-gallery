@@ -1,0 +1,25 @@
+{
+  "title": "Tabba",
+  "description": "Work, plan, organize and more, all built into your new tab. No apps to open, no switching windows.",
+  "image": {
+    "src": "screenshots/tabba9168.png"
+  },
+  "tags": [
+    "Prodcutivity",
+    "Calendar",
+    "Organization",
+    "Timezones",
+    "Links",
+    "To-do List",
+    "Customizable",
+    "Analog Clock"
+  ],
+  "dateAdded": 1796658356869,
+  "proprietary": true,
+  "dateUpdated": 1780697157000,
+  "firefoxLink": "https://addons.mozilla.org/en-US/firefox/addon/tabba/",
+  "chromeLink": "https://chromewebstore.google.com/detail/tabba-%E2%80%93-minimal-new-tab-s/phndjoeghheelmkafjelejanbpaaencl",
+  "websiteLink": "https://www.tabba.so/",
+  "edgeLink": "https://microsoftedge.microsoft.com/addons/detail/tabba-%E2%80%93-minimal-new-tab-s/kdfhbphpefnegpcjmppilplpihipcgla",
+  "keywords": "time management draw date calculator themes unicode characters symbols"
+}
