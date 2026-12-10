@@ -159,12 +159,24 @@ let starCount;
 
 async function getREST(url, platform) {
     try {
+        const headers = {
+            "User-Agent": "startpage-gallery-bot",
+            "Accept": "application/vnd.github+json"
+        };
+
+        if (platform === "github" && process.env.GITHUB_TOKEN) {
+            headers["Authorization"] = `Bearer ${process.env.GITHUB_TOKEN}`;
+        }
+
         const response = await fetch(url);
         if (response.status === 404) {
             throw new Error("Error: Invalid URL");
         }
 
-        if (!response.ok) throw new Error("Error fetching release data");
+        if (!response.ok) {
+            const errorDetails = await response.text();
+            throw new Error(`HTTP ${response.status} fetching release data: ${errorDetails}`);
+        }
 
         const data = await response.json();
         let stars = "";
