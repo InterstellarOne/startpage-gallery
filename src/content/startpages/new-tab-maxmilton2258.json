@@ -1,0 +1,24 @@
+{
+  "title": "New Tab (maxmilton)",
+  "description": "A striaghtforward new tab page with quick access to your bookmarks, tabs, top sites, and search.",
+  "image": {
+    "src": "screenshots/new-tab-maxmilton2258.png"
+  },
+  "tags": [
+    "Top Sites",
+    "Bookmarks",
+    "Tabs",
+    "Recently Closed",
+    "Search",
+    "Simple",
+    "Customizable",
+    "Sync"
+  ],
+  "dateAdded": 1796931890095,
+  "proprietary": false,
+  "dateUpdated": 1796901205000,
+  "gitLink": "https://github.com/maxmilton/new-tab",
+  "chromeLink": "https://chromewebstore.google.com/detail/new-tab/cpcibnbdmpmcmnkhoiilpnlaepkepknb",
+  "stars": 106,
+  "keywords": "most visited"
+}

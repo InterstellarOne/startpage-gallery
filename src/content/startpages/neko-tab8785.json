@@ -1,0 +1,21 @@
+{
+  "title": "Neko-Tab",
+  "description": "A minimalist, terminal-style new tab page for your browser. Replaces your new tab with a keyboard-driven workspace. No search bar, no shortcuts grid — just a command palette that does everything.",
+  "image": {
+    "src": "screenshots/neko-tab8785.png"
+  },
+  "tags": [
+    "Command Palette",
+    "AI Mode",
+    "Themes",
+    "Clock",
+    "Focus Mode",
+    "Scratchpad",
+    "Links",
+    "Customizable"
+  ],
+  "dateAdded": 1796939288234,
+  "proprietary": false,
+  "gitLink": "https://github.com/uddin-rajaul/Neko-Tab",
+  "keywords": "calendar gmail email zen date typing test status bar google integrations ping github streak custom font asciii art backup restore export import keyboard shortcuts date greeting"
+}
