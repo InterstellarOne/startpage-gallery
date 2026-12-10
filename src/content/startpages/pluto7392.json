@@ -1,0 +1,26 @@
+{
+  "title": "Pluto",
+  "description": "A beautiful minimal new tab extension with a single, configurable widget.",
+  "image": {
+    "src": "screenshots/pluto7392.png"
+  },
+  "tags": [
+    "Random Wallpaper",
+    "Minimalist",
+    "Clock",
+    "Analog Clock",
+    "Message",
+    "Weather",
+    "Date",
+    "Timer"
+  ],
+  "dateAdded": 1796945431777,
+  "proprietary": false,
+  "dateUpdated": 1789495661000,
+  "gitLink": "https://github.com/BirjuVachhani/pluto",
+  "chromeLink": "https://chromewebstore.google.com/detail/pluto/cjhgdglialdlkabijejcpddhjjagdkio",
+  "websiteLink": "https://birjuvachhani.github.io/pluto/",
+  "edgeLink": "https://microsoftedge.microsoft.com/addons/detail/pluto/fhldfedplhnmdpfkdmdopelpbhjkmken",
+  "stars": 41,
+  "keywords": "customizable custom font"
+}
