@@ -1,0 +1,22 @@
+{
+  "title": "Satellite New Tab Page",
+  "description": "This extension displays the latest image of our planet Earth as seen from the Himawari 8 Satellite every time you open a new tab. The satellite has been deployed by the Japan Meteorological Agency and takes photographs of Earth every 10 minutes. The extension also supports images from the GOES, DSCOVR, and Meteosat satellites.",
+  "image": {
+    "src": "screenshots/satellite-new-tab-page3199.png"
+  },
+  "tags": [
+    "Wallpaper",
+    "Satellite",
+    "Earth",
+    "Space",
+    "Planet"
+  ],
+  "dateAdded": 1796935953555,
+  "proprietary": false,
+  "dateUpdated": 1796508579000,
+  "gitLink": "https://github.com/domoritz/satellite-new-tab?tab=BSD-3-Clause-1-ov-file",
+  "firefoxLink": "https://addons.mozilla.org/en-US/firefox/addon/satellite-new-tab-page/",
+  "chromeLink": "https://chromewebstore.google.com/detail/satellite-new-tab-page/llelgapflianaapmnpncgakfjhfhnojm",
+  "websiteLink": "https://domoritz.github.io/satellite-new-tab/",
+  "stars": 71
+}
