@@ -1,0 +1,24 @@
+{
+  "title": "Macify",
+  "description": "Transform Chrome's new tab into macOS's gorgeous aerial screensaver videos.",
+  "image": {
+    "src": "screenshots/macify8962.png"
+  },
+  "tags": [
+    "Video Wallpaper",
+    "Quote",
+    "Clock",
+    "Zen Mode",
+    "Top Sites",
+    "Weather",
+    "Forecast",
+    "Motto"
+  ],
+  "dateAdded": 1796961070559,
+  "proprietary": false,
+  "dateUpdated": 1785803697000,
+  "gitLink": "https://github.com/jason5ng32/Macify",
+  "chromeLink": "https://chromewebstore.google.com/detail/macify-gorgeous-aerial-vi/lgdipcalomggcjkohjhkhkbcpgladnoe",
+  "stars": 190,
+  "keywords": "frequently visited"
+}
