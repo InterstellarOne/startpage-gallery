@@ -1,0 +1,22 @@
+{
+  "title": "Namitab",
+  "description": "Nami is japanese for wave. This new tab page is inspired by Great Wave off Kanegawa and vaporwave/windows 95 aesthetics.",
+  "image": {
+    "src": "screenshots/namitab3091.png"
+  },
+  "tags": [
+    "Clock",
+    "Links",
+    "Search",
+    "Bangs",
+    "Vaporwave",
+    "Retro",
+    "Windows 95"
+  ],
+  "dateAdded": 1796961531470,
+  "proprietary": true,
+  "dateUpdated": 1796716417000,
+  "gitLink": "https://github.com/jamesNWT/Namitab",
+  "websiteLink": "https://jamesnwt.github.io/Namitab/",
+  "stars": 25
+}
