@@ -17,7 +17,7 @@ async function getREST(url, platform) {
             headers["Authorization"] = `Bearer ${process.env.GITHUB_TOKEN}`;
         }
 
-        const response = await fetch(url);
+        const response = await fetch(url, { headers });
         if (response.status === 404) {
             throw new Error("Error: Invalid URL");
         }
