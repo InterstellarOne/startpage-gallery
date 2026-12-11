@@ -1,0 +1,19 @@
+{
+  "title": "Clocks Chrome New Tab",
+  "description": "Yet another Chrome new tab extension but with many clocks.",
+  "image": {
+    "src": "screenshots/clocks-chrome-new-tab4462.png"
+  },
+  "tags": [
+    "Clocks",
+    "Clock",
+    "Minimalist",
+    "Simple"
+  ],
+  "dateAdded": 1796962488353,
+  "proprietary": false,
+  "dateUpdated": 1692096715000,
+  "gitLink": "https://github.com/rendinjast/clocks-newpage",
+  "websiteLink": "https://confident-hopper-dcac3d.netlify.app/",
+  "stars": 53
+}
