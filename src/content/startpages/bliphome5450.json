@@ -1,0 +1,19 @@
+{
+  "title": "Bliphome",
+  "description": "This extensions leverages your bookmarks to create a minimalist new tab with quick dial functionality. When first launched it will check and if necessary create a bookmark folder called \"New tab\". It then will show all the bookmarks inside that folder.",
+  "image": {
+    "src": "screenshots/bliphome5450.png"
+  },
+  "tags": [
+    "Bookmarks",
+    "Minimalist",
+    "Simple",
+    "Quote"
+  ],
+  "dateAdded": 1797131615818,
+  "proprietary": false,
+  "dateUpdated": 1703708583000,
+  "gitLink": "https://github.com/folletto/Bliphome",
+  "chromeLink": "https://chromewebstore.google.com/detail/bliphome-simple-new-tab-q/nifjdhmnceooklbbcbddfinloppofbdf",
+  "stars": 7
+}
