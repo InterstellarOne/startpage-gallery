@@ -1,0 +1,23 @@
+{
+  "title": "startpage (olbaplegal)",
+  "description": "A startpage inspired by the design of 4chan.",
+  "image": {
+    "src": "screenshots/startpage-olbaplegal8095.png"
+  },
+  "tags": [
+    "Links",
+    "Themes",
+    "Categories",
+    "Stats",
+    "Notes",
+    "Tasks",
+    "Weather",
+    "Image"
+  ],
+  "dateAdded": 1797131133965,
+  "proprietary": true,
+  "dateUpdated": 1795025091000,
+  "gitLink": "https://github.com/olbaplegal/startpage",
+  "stars": 5,
+  "keywords": "to-do list sidebar options static time zones timezones date countdowns holiday currency rates crypto fiat keyboard shortcuts import export backup"
+}
