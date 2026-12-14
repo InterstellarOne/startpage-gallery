@@ -23,7 +23,7 @@ async function getREST(url, platform) {
 
         
         if (response.status === 404) {
-            throw new Error(`Invalid URL ${url}`);
+            throw new Error(`Invalid URL ${url}. Did you leave a trailing slash?`);
         }
 
         if (!response.ok) {
@@ -132,6 +132,18 @@ for (const file of files) {
                 endpoint = new URL(
                     urlPart,
                     "https://codeberg.org/"
+                ).href;
+
+                data = await getREST(endpoint, "codeberg");
+                newStars = data[0];
+                newDate = data[1];
+
+                break;
+            case "git.ghomistty.com":
+                urlPart = "api/v1/repos/" + urlPath;
+                endpoint = new URL(
+                    urlPart,
+                    "https://git.ghomistty.com/"
                 ).href;
 
                 data = await getREST(endpoint, "codeberg");
