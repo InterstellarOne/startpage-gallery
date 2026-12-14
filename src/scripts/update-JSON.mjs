@@ -210,7 +210,7 @@ for (const file of files) {
         console.error("Cannot parse file", content.title)
     }
 
-    if (newStars != curStars && content.stars !== undefined) {
+    if (newStars !== 0 && newStars !== curStars && content.stars !== undefined && data[0] !== null) {
         content.stars = newStars;
         console.log("Updated star count of", content.title)
     } else if (content.stars == undefined){
