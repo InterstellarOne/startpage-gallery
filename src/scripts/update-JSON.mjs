@@ -12,12 +12,16 @@ async function getREST(url, platform) {
             "User-Agent": "startpage-gallery-bot",
             "Accept": "application/vnd.github+json"
         };
-
+        
+        let response = "";
         if (platform === "github" && process.env.GITHUB_TOKEN) {
             headers["Authorization"] = `Bearer ${process.env.GITHUB_TOKEN}`;
+            response = await fetch(url, { headers });
+        } else {
+            response = await fetch(url);
         }
 
-        const response = await fetch(url, { headers });
+        
         if (response.status === 404) {
             throw new Error("Error: Invalid URL");
         }
