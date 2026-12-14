@@ -2,7 +2,7 @@
 name: Edit existing
 about: Edit an existing Startpage
 title: ''
-labels: 'edit'
+labels: edit
 assignees: ''
 
 ---
