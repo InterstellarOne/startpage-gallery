@@ -23,7 +23,7 @@ async function getREST(url, platform) {
 
         
         if (response.status === 404) {
-            throw new Error("Error: Invalid URL");
+            throw new Error(`Invalid URL ${url}`);
         }
 
         if (!response.ok) {
@@ -152,7 +152,7 @@ for (const file of files) {
                 
                 break;
             default:
-                console.error("Unidentified hostname");
+                console.error(`Unidentified hostname ${url}`);
         }
     } else if (content.firefoxLink) {
         const url = new URL(content.firefoxLink);
