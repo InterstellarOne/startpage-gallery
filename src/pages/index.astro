@@ -50,6 +50,8 @@ const startpages = await getCollection("startpages");
     });
 
     cards.forEach((card) => grid.appendChild(card));
+    document.body.scrollTop = 0; // For Safari
+    document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
   }
 
   function filterPlatform(platform: string) {
