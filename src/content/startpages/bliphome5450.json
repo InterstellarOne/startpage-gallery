@@ -1,6 +1,6 @@
 {
   "title": "Bliphome",
-  "description": "This extensions leverages your bookmarks to create a minimalist new tab with quick dial functionality. When first launched it will check and if necessary create a bookmark folder called \"New tab\". It then will show all the bookmarks inside that folder.",
+  "description": "This extension leverages your bookmarks to create a minimalist new tab with quick dial functionality. When first launched it will check and if necessary create a bookmark folder called \"New tab\". It then will show all the bookmarks inside that folder.",
   "image": {
     "src": "screenshots/bliphome5450.png"
   },
