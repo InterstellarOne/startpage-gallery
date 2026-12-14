@@ -1,0 +1,24 @@
+{
+  "title": "lavender",
+  "description": "a soft, minimal new tab for your browser",
+  "image": {
+    "src": "screenshots/lavender6577.png"
+  },
+  "tags": [
+    "Minimalist",
+    "Pastel",
+    "Themes",
+    "Clock",
+    "Date",
+    "Weather",
+    "Simple"
+  ],
+  "dateAdded": 1797132100872,
+  "proprietary": false,
+  "dateUpdated": 1740442597000,
+  "gitLink": "https://github.com/fvrests/lavender",
+  "firefoxLink": "https://addons.mozilla.org/en-US/firefox/addon/lavender-new-tab/",
+  "chromeLink": "https://chromewebstore.google.com/detail/lavender-new-tab/ffobepdbanoiodmfimpmanafepclokbc",
+  "websiteLink": "https://lavender.fvrests.dev/",
+  "stars": 52
+}
