@@ -1,0 +1,22 @@
+{
+  "title": "Starty",
+  "description": "A customizable new tab page with separate workspaces that switch automatically based on your schedule. Organize websites into visual bookmarks and folders, take notes, manage tasks, and stay focused with a built-in Pomodoro timer. Free, private, and no account required.",
+  "image": {
+    "src": "screenshots/starty5422.png"
+  },
+  "tags": [
+    "Workspaces",
+    "Customizable",
+    "Bookmarks",
+    "Folders",
+    "Minimalist",
+    "Widgets",
+    "Pomodoro",
+    "Focus Mode"
+  ],
+  "dateAdded": 1797502227894,
+  "proprietary": true,
+  "dateUpdated": 1797638400000,
+  "chromeLink": "https://chromewebstore.google.com/detail/lcpahncamempakhbakmdghafihlnlejh",
+  "keywords": "visual bookmarks links shortcuts productivity workspace scheduler automatic switching notes tasks to-do todo timer clock wallpaper textures themes dark light minimal privacy offline local free"
+}
