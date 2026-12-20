@@ -133,7 +133,7 @@ const startpages = await getCollection("startpages");
     checkNoResults();
   });
 
-  sortCards("updated");
+  sortCards("latest");
 
   function checkNoResults() {
     if (cards.every((card) => card.style.display === "none")) {
