@@ -1,0 +1,20 @@
+{
+  "title": "8bitdash",
+  "description": "8bitdash is a simple dashboard with animated pixelated backgrounds, a CRT filter, and a pixel art tool.",
+  "image": {
+    "src": "screenshots/8bitdash7077.png"
+  },
+  "tags": [
+    "Random Wallpaper",
+    "Video Wallpaper",
+    "Gallery",
+    "Themes",
+    "Clock",
+    "Greeting",
+    "Effects"
+  ],
+  "dateAdded": 1797864036048,
+  "proprietary": true,
+  "dateUpdated": 0,
+  "websiteLink": "https://www.8bitdash.com/dashboard"
+}
