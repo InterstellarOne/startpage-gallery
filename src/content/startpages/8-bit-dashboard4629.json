@@ -1,6 +1,6 @@
 {
   "title": "8 Bit Dashboard",
-  "description": "8 Bit Dashboard is a simple and configureable dashboard with an 8bit aesthetic and animated pixelized backgrounds.",
+  "description": "8 Bit Dashboard is a simple and configureable dashboard with an 8bit aesthetic and animated pixelated backgrounds.",
   "image": {
     "src": "screenshots/8-bit-dashboard4629.png"
   },
@@ -18,5 +18,5 @@
   "proprietary": true,
   "dateUpdated": 0,
   "websiteLink": "https://8bitdashboard.com/",
-  "keywords": "clock greeting accessibility to-do list"
+  "keywords": "clock greeting accessibility to-do list timer"
 }
