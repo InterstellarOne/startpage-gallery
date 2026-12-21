@@ -1,0 +1,25 @@
+{
+  "title": "Stilltab",
+  "description": "A calm new tab with a beautiful photo, focus tools and gentle widgets. Stilltab turns your new tab into one quiet, customisable page.",
+  "image": {
+    "src": "screenshots/stilltab5135.jpg"
+  },
+  "tags": [
+    "Wallpaper",
+    "Workspaces",
+    "Widgets",
+    "Calendar",
+    "Notes",
+    "Customizable",
+    "Links",
+    "Bookmarks"
+  ],
+  "dateAdded": 1797873304698,
+  "proprietary": false,
+  "dateUpdated": 1797802291000,
+  "gitLink": "https://github.com/pranaybathini/StillTab",
+  "chromeLink": "https://chromewebstore.google.com/detail/stilltab/oenifghkonhcpicdcpcpfnkmihjfeajd",
+  "websiteLink": "https://stilltab.pranaybathini.com/",
+  "stars": 5,
+  "keywords": "todoist clock time quotes tab stash calculator unit converter password manager iframe webview time tracker tasks countdown graditude intention profiles themes glass daily layouts custom css"
+}
