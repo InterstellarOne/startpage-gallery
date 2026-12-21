@@ -1,0 +1,21 @@
+{
+  "title": "WallEngine",
+  "description": "Live wallpapers from Wallpaper Engine (Web, Video & WebGL2 Scene with shaders, particles, .mdl animations & live clocks/dates) on your New Tab & search pages. Glass search bar, tab mini-player, pinned sites, playlist rotation & theme studio — 100% offline.",
+  "image": {
+    "src": "screenshots/wallengine8328.png"
+  },
+  "tags": [
+    "Wallpaper Engine",
+    "Interactive Wallpapers",
+    "Clock",
+    "Now Playing",
+    "Widgets",
+    "Search",
+    "Links",
+    "Firefox Tabs Theme"
+  ],
+  "dateAdded": 1797864787928,
+  "proprietary": true,
+  "dateUpdated": 1797773816000,
+  "firefoxLink": "https://addons.mozilla.org/firefox/addon/wallengine-live-wallpapers/"
+}
