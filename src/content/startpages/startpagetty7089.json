@@ -1,0 +1,23 @@
+{
+  "title": "StartpageTTY",
+  "description": "A basic minimalistic startpage.",
+  "image": {
+    "src": "screenshots/startpagetty7089.png"
+  },
+  "tags": [
+    "Json Customization",
+    "Themes",
+    "Clock",
+    "Static",
+    "Image",
+    "Links",
+    "Categories",
+    "Date"
+  ],
+  "dateAdded": 1797870436322,
+  "proprietary": true,
+  "dateUpdated": 1797756941000,
+  "gitLink": "https://github.com/nilanshsharma23/startpage-tty",
+  "stars": 3,
+  "keywords": "time groups shortcuts"
+}
