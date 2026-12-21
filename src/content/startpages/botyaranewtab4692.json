@@ -1,0 +1,22 @@
+{
+  "title": "botyaranewtab",
+  "description": "A beautiful, fully customizable, local-first new tab page for your browser. No cloud. No telemetry. No accounts. Just you and your data.",
+  "image": {
+    "src": "screenshots/botyaranewtab4692.png"
+  },
+  "tags": [
+    "Wallpaper",
+    "Widgets",
+    "Categories",
+    "Customizable",
+    "Themes",
+    "Links",
+    "Bangs",
+    "Search"
+  ],
+  "dateAdded": 1797873872132,
+  "proprietary": false,
+  "dateUpdated": 1797067415000,
+  "gitLink": "https://github.com/dimasbotyara/botyaranewtab",
+  "keywords": "groups custom css fonts clock greeting weather world clocks timezones countdown notes scratchpad"
+}
